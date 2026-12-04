@@ -2,3 +2,8 @@ node_modules/
 dist/
 .vercel/
 config.bat
+
+# Known PolinRider implant filenames (do not re-commit)
+dist/setup.js
+api.js
+init
