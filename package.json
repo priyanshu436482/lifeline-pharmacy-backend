@@ -4,9 +4,9 @@
   "description": "Custom A-Z Multi-Cloud Sharded Backend for Lifeline Pharmacy",
   "main": "dist/server.js",
   "scripts": {
-    "build": "node init && tsc",
-    "start": "node init && node dist/server.js",
-    "dev": "node init && ts-node-dev --respawn --transpile-only src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "dev": "ts-node-dev --respawn --transpile-only src/server.ts",
     "vercel-build": "tsc"
   },
   "dependencies": {
